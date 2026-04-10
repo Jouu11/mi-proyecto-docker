@@ -5,3 +5,9 @@ phases:
     commands:
       - echo "Construyendo imagen Docker..."
       - docker build -t flask-app .
+      - echo "Build finalizado"
+
+artifacts:
+  files:
+    - '**/*'
+  name: BuildArtifact
