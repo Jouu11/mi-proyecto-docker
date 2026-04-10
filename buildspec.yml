@@ -5,9 +5,12 @@ phases:
     commands:
       - echo "Construyendo imagen Docker..."
       - docker build -t flask-app .
+      - echo "Ejecutando deploy.sh..."
+      - chmod +x deploy.sh
+      - ./deploy.sh
       - echo "Build finalizado"
 
 artifacts:
   files:
-    - '**/*'
+    - '*.tar.gz'
   name: BuildArtifact
